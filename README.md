@@ -2,7 +2,7 @@
 ASTRA CUBE — изометрическая 3D-головоломка
 Отправляйтесь в космическое путешествие, где каждый уровень — это новая головоломка, а каждый ход имеет значение!
 
-<img src="https://github.com/evilgen21/neonlink2098/blob/main/1.png" width="194" height="420"> <img src="https://github.com/evilgen21/neonlink2098/blob/main/2.png" width="194" height="420"> <img src="https://github.com/evilgen21/neonlink2098/blob/main/3.png" width="194" height="420"> <img src="https://github.com/evilgen21/neonlink2098/blob/main/4.png" width="194" height="420">
+<img src="https://github.com/evilgen21/neonlink2098/blob/main/ASTRA_CUBE_iPhone17ProMax_1_1290x2796.png" width="194" height="420"> <img src="https://github.com/evilgen21/neonlink2098/blob/main/ASTRA_CUBE_iPhone17ProMax_2_1290x2796.png.png" width="194" height="420"> <img src="https://github.com/evilgen21/neonlink2098/blob/main/ASTRA_CUBE_iPhone17ProMax_3_1290x2796.png.png" width="194" height="420"> <img src="https://github.com/evilgen21/neonlink2098/blob/main/ASTRA_CUBE_iPhone17ProMax_4_1290x2796.png.png" width="194" height="420">
 
 ASTRA CUBE — атмосферная 3D-головоломка, в которой вам предстоит управлять кубом, исследовать необычные игровые поля, собирать цветные элементы и находить правильный путь к победе.
 100 уровней — 100 испытаний
