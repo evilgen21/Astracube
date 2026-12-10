@@ -27,4 +27,4 @@ ASTRA CUBE — один ход может изменить всё!
 
 Обратная связь Мы всегда рады услышать ваше мнение! Если у вас возникли вопросы, предложения или проблемы с приложением, напишите нам на почту: yauheni.sabina.dev@icloud.com. Мы постараемся помочь вам в кратчайшие сроки!
 
-Скачать ASTRA CUBE <a href="https://apps.apple.com/la/developer/yauheni-sabina/id6836911770">ASTRA CUBE</a>
+Скачать ASTRA CUBE <a href="https://apps.apple.com/app/astracube/id6844475014">ASTRA CUBE</a>
